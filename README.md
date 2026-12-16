@@ -1,3 +1,3 @@
-# info-portfolio
+# Info-portfolio
 
-Information pour publier et héberger votre portfolio.
+Informations pour publier et héberger votre portfolio.

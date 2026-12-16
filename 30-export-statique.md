@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Site statique
-permalink: statique.html
+title: Export statique
+permalink: export-statique.html
 ---
 
-### Site statique
+## Export statique
 
 Infos sur la production d'une version statique.
 
@@ -13,7 +13,7 @@ Infos sur la production d'une version statique.
 
 Cela produit une version statique en HTML, que l'on peut héberger facilement, p.ex. sur Github ou sur Netlify.
 
-Avec Github: 
+### Processus avec Github
 
 - Créer un compte Github.
 - Créer un repository.
