@@ -18,3 +18,11 @@ Hébergement gratuit pour des sites statiques (en HTML):
 
 - Github Pages - [voir le mode d'emploi](https://cours-web.ch/git/github-pages.html)
 - [Netlify](https://www.netlify.com/)
+
+Hébergement gratuit pour un site WordPress: obtenir [l'hébergement étudiant chez Infomaniak](https://www.infomaniak.com/fr/support/faq/2229/programme-etudiant-obtenir-gratuitement-un-hebergement-web-et-une-ksuite-standard-pour-developper-ses-competences-digitales).
+
+Une fois l'hébergement obtenu:
+
+- Installer depuis l'interface Infomaniak un nouveau site WordPress.
+- Installer l'extension WPMigrate.
+- Migrer le site dans le nouvel emplacement.
