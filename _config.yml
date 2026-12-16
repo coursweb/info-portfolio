@@ -2,6 +2,7 @@ remote_theme: coursweb/jk-theme
 title: Infos portfolio
 description: Information pour publier et héberger votre portfolio.
 lang: fr-FR
+version: 0.1
 chapters:
  - title: Cours-web
    url: https://cours-web.ch/
