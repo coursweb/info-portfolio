@@ -6,7 +6,6 @@ permalink: hebergement-etudiant.html
 
 Ce guide explique comment obtenir **gratuitement** un hébergement web chez **Infomaniak** grâce à son **programme éducation**. Une fois que c'est fait, tu peux y mettre ton site.
 
-![Les étapes en un coup d'œil](img/etu-00-resume.png)
 
 ---
 
@@ -35,7 +34,6 @@ La gratuité se renouvelle chaque année tant que tu es étudiant, **4 ans maxim
 - **Carte d'identité** valide, **recto et verso**, photo nette et lisible.
 - Ton **adresse e-mail de l'école**.
 
-![Les documents à préparer](img/etu-01-documents.png)
 
 ---
 
@@ -45,7 +43,6 @@ Va sur <https://welcome.infomaniak.com/signup> et crée ton compte. Si tu en as 
 
 **Important :** la gratuité est liée à **ce compte**. Retiens bien l'adresse e-mail que tu utilises.
 
-![Créer un compte](img/etu-02-compte.png)
 
 ---
 
@@ -55,8 +52,6 @@ Va sur <https://welcome.infomaniak.com/signup> et crée ton compte. Si tu en as 
 2. Clique sur **Rejoindre le programme éducation**.
 3. Envoie les documents demandés.
 
-![Envoyer la demande](img/etu-03-demande.png)
-
 ---
 
 ## 6. Confirmer ton e-mail et attendre
@@ -65,7 +60,6 @@ Va sur <https://welcome.infomaniak.com/signup> et crée ton compte. Si tu en as 
 2. Valide la demande.
 3. Attends la réponse : la page de l'offre annonce **24 h**, l'aide Infomaniak parle de **quelques jours**.
 
-![Confirmer et patienter](img/etu-04-validation.png)
 
 ---
 
@@ -81,7 +75,6 @@ Quand ta demande est acceptée :
 6. Dans le récapitulatif du panier, **active la gratuité** avec le menu déroulant à côté du produit (ou saisis le code reçu).
 7. Vérifie le total : seul le **nom de domaine** doit être payant. Termine la commande.
 
-![Commander l'hébergement](img/etu-05-commande.png)
 
 ---
 
