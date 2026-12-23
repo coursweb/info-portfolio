@@ -20,7 +20,7 @@ La gratuité se renouvelle chaque année tant que tu es étudiant, **4 ans maxim
 
 ---
 
-## 2. Vérifier que tu y as droit
+## Vérifier que tu y as droit
 
 - Tu es **majeur**, ou tu as une **autorisation parentale**.
 - Tu étudies dans un des pays acceptés : Suisse, France, Belgique, Allemagne, Italie, Autriche, Espagne ou Canada.
@@ -28,7 +28,7 @@ La gratuité se renouvelle chaque année tant que tu es étudiant, **4 ans maxim
 
 ---
 
-## 3. Préparer les documents
+## Préparer les documents
 
 - **Carte d'étudiant** ou **attestation scolaire** à jour, avec le nom de l'école, l'année scolaire, ton nom et ton prénom.
 - **Carte d'identité** valide, **recto et verso**, photo nette et lisible.
@@ -37,7 +37,7 @@ La gratuité se renouvelle chaque année tant que tu es étudiant, **4 ans maxim
 
 ---
 
-## 4. Créer un compte Infomaniak
+## Créer un compte Infomaniak
 
 Va sur <https://welcome.infomaniak.com/signup> et crée ton compte. Si tu en as déjà un, connecte-toi.
 
@@ -46,7 +46,7 @@ Va sur <https://welcome.infomaniak.com/signup> et crée ton compte. Si tu en as 
 
 ---
 
-## 5. Envoyer la demande
+## Envoyer la demande
 
 1. Va sur <https://www.infomaniak.com/fr/education>.
 2. Clique sur **Rejoindre le programme éducation**.
@@ -54,7 +54,7 @@ Va sur <https://welcome.infomaniak.com/signup> et crée ton compte. Si tu en as 
 
 ---
 
-## 6. Confirmer ton e-mail et attendre
+## Confirmer ton e-mail et attendre
 
 1. Ouvre la boîte mail **de ton école**.
 2. Valide la demande.
@@ -63,7 +63,7 @@ Va sur <https://welcome.infomaniak.com/signup> et crée ton compte. Si tu en as 
 
 ---
 
-## 7. Commander l'hébergement
+## Commander l'hébergement
 
 Quand ta demande est acceptée :
 
@@ -78,7 +78,7 @@ Quand ta demande est acceptée :
 
 ---
 
-## 8. Et après ?
+## Et après ?
 
 Ton hébergement est prêt. Pour mettre ton site WordPress en ligne, suis le [guide de migration](migration.html).
 
@@ -86,7 +86,7 @@ Chaque année, **avant la fin de la première année gratuite**, contacte Infoma
 
 ---
 
-## 9. Problèmes fréquents
+## Problèmes fréquents
 
 | Problème | Solution |
 |---|---|
