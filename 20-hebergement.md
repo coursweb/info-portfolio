@@ -9,7 +9,7 @@ Ce guide explique comment obtenir **gratuitement** un hébergement web chez **In
 
 ---
 
-## 1. Ce que tu obtiens (et ce qui reste payant)
+## Ce que tu obtiens (et ce qui reste payant)
 
 | Gratuit | Payant |
 |---|---|
